@@ -1,0 +1,26 @@
+id,name,age,email,salary,department,join_date,score
+1,Alice Johnson,29,alice@example.com,72000,Engineering,2021-03-15,88.5
+2,Bob Smith,34,bob@example.com,85000,Marketing,2019-07-22,76.0
+3,,41,carol@example.com,91000,Engineering,2020-11-01,
+4,David Lee,28,,62000,Sales,2022-01-10,55.2
+5,Eve Martinez,999,eve@example.com,,HR,2018-05-30,91.0
+6,Frank Brown,31,frank@example.com,78000,Engineering,not-a-date,84.3
+1,Alice Johnson,29,alice@example.com,72000,Engineering,2021-03-15,88.5
+8,,52,,110000,,2017-09-14,
+9,Grace Kim,38,grace@example.com,95000,Engineering,2016-04-05,79.8
+10,Henry Wilson,45,henry@example.com,88000,Marketing,2015-12-20,
+11,Iris Chen,,iris@example.com,67000,Sales,2023-02-28,62.1
+12,Jack Taylor,33,jack@example.com,-5000,HR,2020-08-17,70.4
+13,,27,liam@example.com,74000,Engineering,2022-06-01,93.2
+14,Mia Davis,31,,81000,Marketing,2019-10-15,
+15,Noah Garcia,29,noah@example.com,76000,Sales,2021-07-08,58.9
+16,Olivia Wilson,36,olivia@example.com,89000,Engineering,2018-03-22,82.1
+17,Peter Brown,41,peter@example.com,,Engineering,2017-11-30,
+18,Quinn Lee,28,quinn@example.com,65000,HR,2023-05-14,77.6
+19,Rachel Kim,35,,92000,Marketing,2016-08-09,88.0
+20,Sam Taylor,999,sam@example.com,105000,Engineering,2015-01-25,95.3
+21,Tina Chen,30,tina@example.com,71000,,2022-09-03,69.8
+22,,44,,83000,Sales,,74.5
+23,Victor Davis,38,victor@example.com,87000,Engineering,2019-04-17,80.2
+24,Wendy Garcia,32,wendy@example.com,,Marketing,2021-12-01,
+1,Alice Johnson,29,alice@example.com,72000,Engineering,2021-03-15,88.5
